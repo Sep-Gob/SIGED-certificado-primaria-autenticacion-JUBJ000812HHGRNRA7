@@ -1,0 +1,2 @@
+# SIGED-certificado-primaria-autenticacion-JUBJ000812HHGRNRA7
+JUBJ000812HHGRNRA7
